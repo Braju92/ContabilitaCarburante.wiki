@@ -1,0 +1,29 @@
+**Requisiti di Installazione:**
+
+PHP ver. 4.5-7
+
+Composer https://getcomposer.org/doc/00-intro.md#system-requirements
+
+Laravel 7.25.0 https://laravel.com/docs/5.0/installation
+
+MySQL e Apache http Server: Consigliato l'uso di Xampp per la gestione di MySQL, Apache e Tomcat
+
+phpMyAdmin https://www.phpmyadmin.net/
+
+
+**Guida all'uso:**
+
+Dopo aver installato i software richiesti è necessario importare il database (ContabilitaCarburante-master\contabilita.sql) utilizzando phpMyAdmin.
+
+Spostarsi poi nella cartella del progetto tramite terminale e utilizzare il comando: "php artisan serve" 
+
+Di default il server HTTP si metterà ad ascoltare sulla porta 8000.
+
+Se la porta è già in uso o se si desidera usare una porta in particolare si può utilizzare
+il comando: "php artisan serve --port=####" (sostituire a #### la porta desiderata)
+
+Usare il browser per recarsi sulla Homepage inserendo 127.0.0.1:#### (Dove #### indica la porta scelta, 8000 default)
+
+
+
+
